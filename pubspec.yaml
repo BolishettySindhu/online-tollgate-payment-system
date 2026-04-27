@@ -1,0 +1,57 @@
+name: toll_app
+description: "A new Flutter project."
+publish_to: 'none' # Prevent accidental publishing
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.11.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Cupertino Icons for iOS-style UI
+  cupertino_icons: ^1.0.9
+
+  # Firebase packages
+  firebase_core: ^4.6.0
+  firebase_auth: ^6.3.0
+  cloud_firestore: ^6.2.0
+
+  # Maps & location
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  geolocator: ^14.0.2
+  intl: ^0.20.2
+  vector_math: ^2.2.0
+
+  # Notifications & Audio
+  flutter_local_notifications: ^17.0.0
+  audioplayers: ^5.2.1
+
+  # PDF generation & printing
+  pdf: ^3.11.0
+  printing: ^5.13.0
+  flutter_dotenv: ^5.1.0
+
+  # Networking & local storage
+  http: ^1.2.2
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/toll_bg.jpg
+    - assets/images/toll_bg1.jpg
+    - assets/images/toll_bg2.jpg
+    - assets/images/toll_bg3.jpg
+    - assets/images/toll_bg4.jpg
+    - assets/images/toll_bg5.jpg
+    - assets/sounds/beep.wav
